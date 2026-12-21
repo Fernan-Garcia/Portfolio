@@ -8,8 +8,6 @@ My personal portfolio: case studies of the software I build and a gallery of my 
 
 **Frameworks** — Laravel · Vue · React Native · Jetpack Compose
 
-**This site** — Next.js (App Router, static export), React, Tailwind CSS
-
 ## Projects
 
 A few of the things I've built — more coming as I publish them here:
